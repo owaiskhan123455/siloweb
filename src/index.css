@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Brand Typography */
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "DM Mono", monospace;
+
+  /* Brand Palette - Tactile Minimalism */
+  --color-silo-charcoal: #1c1c19;
+  --color-silo-brown: #230f03;
+  --color-silo-amber: #885200;
+  --color-silo-amber-light: #ffddbb;
+  --color-silo-cream: #fcf9f4;
+  --color-silo-stone: #e5e2dd;
+  --color-silo-taupe: #82746e;
+
+  /* Elevations */
+  --shadow-silo: 0 16px 32px -12px rgba(59, 35, 20, 0.08);
+  --shadow-silo-heavy: 0 24px 40px -12px rgba(59, 35, 20, 0.15);
+}
+
+@layer base {
+  body {
+    @apply bg-silo-cream text-silo-charcoal font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-bold tracking-tight;
+  }
+}
+
+/* Texture Overlay */
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "The Silo Restaurant",
+  "description": "Premium industrial-chic dining experience in Islamabad, Pakistan. Architectural heritage meets soulful Pakistani hospitality.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
